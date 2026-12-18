@@ -1,0 +1,7 @@
+# secrets and local state never go in
+makefun-keypair.json
+*keypair*.json
+credentials
+.makefun/credentials
+__pycache__/
+*.pyc
